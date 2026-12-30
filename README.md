@@ -11,12 +11,13 @@ I'm a first-year Mechatronics student at Ontario Tech University, working toward
 
 ## Projects
 
-| Project | What it is |
-| --- | --- |
-| [TJU, Tipu's Jacket infoUnit](https://github.com/Tipu-Hassan/TJU) | A 4-layer wearable board with a bare nRF52840 and a 2.13 inch e-ink screen, designed in KiCad for JLCPCB assembly |
-| [Motorized robotic hand](https://github.com/Tipu-Hassan/robotic-hand) | A 3D printed, servo-driven hand with string tendons and a custom Raspberry Pi Pico servo shield PCB |
+- [Motorized robotic hand](https://github.com/Tipu-Hassan/robotic-hand): a 3D printed hand with a custom servo PCB
+- TJU, Tipu's Jacket infoUnit: a wearable e-ink board I'm designing
+- [LED board](https://www.linkedin.com/in/tipu-hassan): a custom LED PCB
+- [Ender 3 printer farm](https://www.linkedin.com/in/tipu-hassan): a farm of about six printers I ran and maintained
+- [Bambu Lab printer farm](https://www.linkedin.com/in/tipu-hassan): the printers I run and maintain now
+- [3D printed LowRider CNC](https://www.linkedin.com/in/tipu-hassan): an open source CNC machine I built
 
 ## Find me
 
-- Portfolio: [tipu-hassan.github.io](https://tipu-hassan.github.io)
-- LinkedIn: [linkedin.com/in/tipu-hassan-b69380228](https://www.linkedin.com/in/tipu-hassan-b69380228/)
+- LinkedIn: [linkedin.com/in/tipu-hassan](https://www.linkedin.com/in/tipu-hassan)
